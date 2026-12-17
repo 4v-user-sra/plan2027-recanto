@@ -518,13 +518,19 @@ export const premisesAndRisksData = {
     title: "Lado Recanto",
     points: [
       "Pix do Meta pago toda terça, para a campanha não parar.",
-      "Decisão do cardápio digital até 15/01."
+      "Decisão do cardápio digital até 15/01.",
+      "Agilidade nas gravações mensais e envio de vídeos novos do forno, rodízio e salão.",
+      "Equipe de salão e cozinha alinhada às ações de terça a quinta (Quinta de Jogos, Sabor do Mês e Desafio dos Stories).",
+      "Aprovação antecipada das ofertas sazonais e envio dos números reais de faturamento para o fechamento mensal."
     ]
   },
   agencySide: {
     title: "Lado V4",
     points: [
-      "Renovar criativos todo mês para baixar a frequência dos anúncios."
+      "Renovar criativos todo mês para baixar a frequência dos anúncios.",
+      "Overview semanal de métricas (sexta) e fecha mês mensal.",
+      "Otimizações e análises constantes das campanhas no Meta Ads e Google Ads.",
+      "Direcionamento criativo das captações e copys das campanhas."
     ]
   }
 };
