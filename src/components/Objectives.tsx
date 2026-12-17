@@ -4,21 +4,23 @@ import { AnimatedCounter } from './AnimatedCounter';
 import {
   Target,
   Lightbulb,
-  BadgeCheck,
+  Camera,
   Gamepad2,
   Pizza,
   Tablet,
   RotateCcw,
-  Smartphone
+  Smartphone,
+  Users
 } from 'lucide-react';
 
 const ideaIcons = {
-  'cracha-premiado': BadgeCheck,
+  'desafio-story-mensal': Camera,
   'quinta-jogos-mezanino': Gamepad2,
   'sabor-do-mes': Pizza,
   'tablets-que-se-pagam': Tablet,
   'volta-pro-recanto': RotateCcw,
-  'cardapio-digital-novo': Smartphone
+  'cardapio-digital-novo': Smartphone,
+  'gente-do-recanto': Users
 };
 
 export function Objectives() {

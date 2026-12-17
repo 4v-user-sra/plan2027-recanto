@@ -19,7 +19,7 @@ export function Closing() {
   return (
     <footer
       ref={sectionRef}
-      className="py-24 md:py-32 px-6 md:px-14 bg-brand-surface/35 text-brand-ivory relative overflow-hidden"
+      className="py-24 md:py-32 px-6 md:px-14 bg-transparent text-brand-ivory relative overflow-hidden"
     >
       <motion.div
         style={{ y: shapeY }}
