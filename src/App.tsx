@@ -12,7 +12,6 @@ import { Objectives } from './components/Objectives';
 import { QuarterlySchedule } from './components/QuarterlySchedule';
 import { PremisesRisksSection } from './components/PremisesRisksSection';
 import { PendingActions } from './components/PendingActions';
-import { SocialMediaSection } from './components/SocialMediaSection';
 import { Closing } from './components/Closing';
 import { InteractiveBackground } from './components/InteractiveBackground';
 
@@ -30,7 +29,6 @@ export default function App() {
         <QuarterlySchedule />
         <PremisesRisksSection />
         <PendingActions />
-        <SocialMediaSection />
         <Closing />
       </div>
     </div>
