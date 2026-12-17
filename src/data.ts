@@ -138,6 +138,8 @@ export const winsSectionData = {
       offerTested: "Close da pizza recém-saída do forno chamando para o rodízio. Um terço de todas as compras do projeto saiu deste vídeo.",
       visualStat: "818 compras",
       visualPercent: 95,
+      imageSrc: "/assets/aistudio/image_8d9faec0.png",
+      imageAlt: "Criativo Recanto da Pizza — Rodízio de Pizza",
       metrics: [
         { label: "Valor de conversão atribuído", value: "R$ 73.123,85" },
         { label: "ROAS", value: "30,06x" },
@@ -152,6 +154,8 @@ export const winsSectionData = {
       offerTested: "Cliente à mesa no salão, com narração sobre a massa. Números dos três principais conjuntos de venda, com custo baixo em todos.",
       visualStat: "540 compras",
       visualPercent: 92,
+      imageSrc: "/assets/aistudio/image_a0e29f2b.png",
+      imageAlt: "Criativo Recanto da Pizza — Mesa do Recanto (massa leve)",
       metrics: [
         { label: "Valor de conversão atribuído", value: "R$ 49.596,95" },
         { label: "ROAS", value: "31,44x" },
@@ -166,6 +170,8 @@ export const winsSectionData = {
       offerTested: "Vídeo de produto com o maior retorno entre os criativos de escala.",
       visualStat: "ROAS 34,20x",
       visualPercent: 98,
+      imageSrc: "/assets/aistudio/image_1f0f5226.png",
+      imageAlt: "Criativo Recanto da Pizza — Pizza Doce (Morango com Chocolate)",
       metrics: [
         { label: "Faturamento atrelado", value: "R$ 27.705,60" },
         { label: "ROAS atribuído", value: "34,20x" },
